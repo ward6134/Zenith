@@ -24,6 +24,8 @@ jobs:
           fi
       - name: Unpack project
         run: unzip -oq zenith.zip -d project
+      - name: Apply my text edits
+        run: python3 apply_overrides.py
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
