@@ -1,4 +1,5 @@
 <resources>
     <string name="supabase_url" translatable="false">https://sopzgrexdfebtivstjfr.supabase.co</string>
     <string name="supabase_key" translatable="false">sb_publishable_ke4K40gqHy3YyVJIQmKPgg_87r_IL83</string>
+    <string name="update_repo" translatable="false">ward6134/zenith-releases</string>
 </resources>
