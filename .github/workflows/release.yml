@@ -1,5 +1,10 @@
 name: Build Zenith fast
 on:
+  push:
+    paths:
+      - 'zenith.zip'
+      - 'overrides/**'
+      - 'apply_overrides.py'
   workflow_dispatch:
 permissions:
   contents: write
