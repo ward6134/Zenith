@@ -2,4 +2,8 @@
     <string name="supabase_url" translatable="false">https://sopzgrexdfebtivstjfr.supabase.co</string>
     <string name="supabase_key" translatable="false">sb_publishable_ke4K40gqHy3YyVJIQmKPgg_87r_IL83</string>
     <string name="update_repo" translatable="false">ward6134/zenith-releases</string>
+    <string name="push_app_id" translatable="false">1:1093843808783:android:e46786c0232be9e391a97a</string>
+    <string name="push_api_key" translatable="false">AIzaSyDkOIdgP9ncdhzDcHqA9Z__baaJouE8d9k</string>
+    <string name="push_project_id" translatable="false">zenith-7cabc</string>
+    <string name="push_sender_id" translatable="false">1093843808783</string>
 </resources>
